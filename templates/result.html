@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h2>Конвертация завершена!</h2>
+    <p>Ваш файл был успешно сконвертирован.</p>
+    <a href="{{ url_for('download', filename=filename) }}">
+        <button>Скачать файл</button>
+    </a>
+{% endblock %}

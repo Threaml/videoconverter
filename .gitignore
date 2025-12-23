@@ -1,0 +1,13 @@
+venv/
+*.env
+
+/uploads/
+converted/
+
+.idea/
+.vscode/
+
+*.log
+
+.DS_Store
+Thumbs.db

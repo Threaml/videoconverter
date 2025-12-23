@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h2>Загрузите файл для конвертации</h2>
+    <form action="/convert" method="POST" enctype="multipart/form-data">
+        <input type="file" name="video" required>
+        <select name="format" required>
+            <option value="h264">MP4 (H.264)</option>
+            <option value="h265">MP4 (H.265)</option>
+            <option value="avi">AVI</option>
+            <option value="mkv">MKV</option>
+            <option value="webm">WEBM</option>
+        </select>
+        <button type="submit">Конвертировать и скачать</button>
+    </form>
+
+    {% if error_message %}
+        <div class="error-message">{{ error_message }}</div>
+    {% endif %}
+{% endblock %}
